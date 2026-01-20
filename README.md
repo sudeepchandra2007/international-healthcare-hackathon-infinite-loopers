@@ -108,11 +108,3 @@ Pull requests are welcome! Feel free to **fork** the project and improve it.
 🚀 Powered by **Flask** & **Google Gemini API**  
 
 ---
-
-Now, commit this **README.md** to GitHub with:  
-```bash
-git add README.md
-git commit -m "Added README file"
-git push origin main
-```
-Let me know if you need any **modifications or improvements**! 🚀🔥
